@@ -11,4 +11,19 @@ You'll need to download and install the following to build Citra:
 * [GLM](https://glm.g-truc.net/0.9.9/index.html) [MAYBE++]
   - Deb: `apt-get install libglm-dev`
 
+### Cloning Citra in Git:
 
+```
+git clone https://github.com/Jules-NC/Frometon-Engine.git
+cd Frometon-Engine
+```
+
+### Building Citra:
+
+**Using gcc:**
+
+```
+mkdir build && cd build
+cmake ../
+make
+```
