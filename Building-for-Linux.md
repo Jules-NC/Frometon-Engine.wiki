@@ -15,14 +15,14 @@ You'll need to download and install the following to build Citra:
 * [assimp](http://www.assimp.org/)
   - Deb: `apt-get install libassimp-dev`
 
-### Cloning Citra in Git:
+### Cloning Frometon-Engine in Git:
 
 ```
 git clone https://github.com/Jules-NC/Frometon-Engine.git
 cd Frometon-Engine
 ```
 
-### Building Citra:
+### Building Frometon-Engine:
 
 **Using gcc:**
 
