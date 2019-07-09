@@ -10,6 +10,8 @@ You'll need to download and install the following to build Citra:
   - Deb: `apt-get install libglew-dev`
 * [GLM](https://glm.g-truc.net/0.9.9/index.html) [MAYBE++]
   - Deb: `apt-get install libglm-dev`
+* [assimp](http://www.assimp.org/)
+  - Deb: `apt-get install libassimp-dev`
 
 ### Cloning Citra in Git:
 
