@@ -1,4 +1,4 @@
-### Dependencies:
+### 1. Dependencies:
 **For the moment, the system is only tested on Ubuntu 18.04**
 
 You'll need to download and install the following to build Citra:
@@ -15,19 +15,34 @@ You'll need to download and install the following to build Citra:
 * [assimp](http://www.assimp.org/)
   - Deb: `apt-get install libassimp-dev`
 
-### Cloning Frometon-Engine in Git:
+### 2. Cloning Frometon-Engine in Git:
 
 ```
 git clone https://github.com/Jules-NC/Frometon-Engine.git
 cd Frometon-Engine
 ```
+### 3. Download the additional libs and files (Textures, etc.)
 
-### Building Frometon-Engine:
+`./install_base.sh `
 
+### 4 Building Frometon-Engine (SLOW)
 **Using gcc:**
 
 ```
 mkdir build && cd build
 cmake ../
+make
+```
+
+3. **run the programm**
+`./Frometon-Engine`
+
+
+## Build Frometon in Release Mode (Optimized):
+**Using gcc:**
+
+```
+mkdir build && cd build
+cmake .. -DCMAKE_BUILD_TYPE=Release
 make
 ```
