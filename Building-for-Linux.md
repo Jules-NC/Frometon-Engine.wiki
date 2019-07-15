@@ -1,7 +1,7 @@
 ### 1. Dependencies:
 **For the moment, the system is only tested on Ubuntu 18.04**
 
-You'll need to download and install the following to build Citra:
+You'll need to download and install the following to build Frometon-Engine:
 
 * [OpenGL](https://www.opengl.org/) [VERIFY WICH ONE]
   - Deb: `apt-get install libgl1-mesa-dev` or/and `apt-get install libgles2-mesa-dev`
