@@ -18,7 +18,7 @@ You'll need to download and install the following to build Citra:
 ### 2. Cloning Frometon-Engine in Git:
 
 ```
-git clone https://github.com/Jules-NC/Frometon-Engine.git
+git clone --recursive https://github.com/Jules-NC/Frometon-Engine.git
 cd Frometon-Engine
 ```
 ### 3. Download the additional libs and files (Textures, etc.)
