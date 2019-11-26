@@ -2,18 +2,19 @@
 **For the moment, the system is only tested on Ubuntu 18.04**
 
 You'll need to download and install the following to build Frometon-Engine:
-
+* [Xorg-dev](https://packages.ubuntu.com/search?keywords=xorg-dev)
+  - `sudo apt-get install xorg-dev`
 * [OpenGL](https://www.opengl.org/) [VERIFY WICH ONE]
-  - Deb: `apt-get install libgl1-mesa-dev` or/and `apt-get install libgles2-mesa-dev`
+  - Deb: `sudo apt-get install libgl1-mesa-dev` or/and `apt-get install libgles2-mesa-dev`
 * [GLFW](https://www.glfw.org/)
   - Version 3 only
-  - Deb: `apt-get install libglfw3-dev`
+  - Deb: `sudo apt-get install libglfw3-dev`
 * [GLEW](http://glew.sourceforge.net/) [MAYBE]
-  - Deb: `apt-get install libglew-dev`
+  - Deb: `sudo apt-get install libglew-dev`
 * [GLM](https://glm.g-truc.net/0.9.9/index.html) [MAYBE++]
-  - Deb: `apt-get install libglm-dev`
+  - Deb: `sudo apt-get install libglm-dev`
 * [assimp](http://www.assimp.org/)
-  - Deb: `apt-get install libassimp-dev`
+  - Deb: `sudo apt-get install libassimp-dev`
 
 ### 2. Cloning Frometon-Engine in Git:
 
@@ -34,8 +35,8 @@ cmake ../
 make
 ```
 
-3. **run the programm**
-`./Frometon-Engine`
+### 5 Running the programm
+**In `build/src`, run the programm** `./Frometon-Engine`
 
 
 ## Build Frometon in Release Mode (Optimized):
